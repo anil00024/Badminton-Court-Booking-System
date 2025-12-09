@@ -1,0 +1,13 @@
+POST http://localhost:5000/api/bookings
+Content-Type: application/json
+
+{
+  "date": "2025-12-09",
+  "startTime": "18:00",
+  "endTime": "19:00",
+  "courtId": "6936e007e67204acad1517fd",
+  "coachId": "6936e007e67204acad151805",
+  "equipment": [
+    { "id": "6936e007e67204acad1515a0", "quantity": 1 }
+  ]
+}
